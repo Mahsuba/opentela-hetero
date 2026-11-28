@@ -39,3 +39,10 @@ a Mac that could run the job more slowly.
 
 These are GitHub's virtual machines, not machines I own. They have no NVIDIA
 or AMD GPU tool, so the profiler says tool_missing (cannot tell), not "no GPU".
+
+## Check on a friend's MacBook (2026-11-28)
+
+Over AnyDesk, typed by hand, nothing installed or copied: `uname -m` said
+arm64, the chip is an Apple M5, and `arch -x86_64 /usr/bin/true` worked
+(Rosetta is installed). This supports the Rosetta explanation above. File
+copy was blocked, so the profiler did not run on this Mac.
