@@ -11,6 +11,10 @@
       {"name": "rtx", "seed": 2, "label": "real GPU, my PC", "profile": "live", "sha": null, "taken_mib_per_gpu": 0},
       {"name": "arm", "seed": 3, "label": "hand-written arm64, no GPU tool", "profile": "experiments/profiles/arm64-handwritten.json", "sha": "2392deced4df410a", "taken_mib_per_gpu": 0}
     ]},
+    {"name": "mixed_arch_real", "degree": "mixed architecture, real arm64 capture", "workers": [
+      {"name": "rtx", "seed": 2, "label": "real GPU, my PC", "profile": "live", "sha": null, "taken_mib_per_gpu": 0},
+      {"name": "arm", "seed": 3, "label": "real capture, GitHub Linux arm64 (Neoverse-N2)", "profile": "experiments/profiles/github-linux-arm64.json", "sha": "3e8f7dd7df0b773f", "taken_mib_per_gpu": 0}
+    ]},
     {"name": "mixed_gpu", "degree": "mixed accelerator", "workers": [
       {"name": "rtx", "seed": 2, "label": "real GPU, my PC", "profile": "live", "sha": null, "taken_mib_per_gpu": 0},
       {"name": "t4", "seed": 3, "label": "saved real capture, Kaggle 2x T4", "profile": "resourceprofiler-v1/examples/fixture-kaggle-t4x2.json", "sha": "6a6999444413e74b", "taken_mib_per_gpu": 0}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "1",
+  "collected_at": "2026-11-28T14:56:31Z",
+  "source": {
+    "mode": "live",
+    "tool": "none"
+  },
+  "cpu": {
+    "arch": "arm64"
+  },
+  "gpu_status": "tool_missing",
+  "gpu_error": "neither nvidia-smi nor rocm-smi is installed",
+  "gpus": []
+}
