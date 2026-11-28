@@ -1,0 +1,23 @@
+{
+  "name": "OpenTela-Hetero Week 7 clusters",
+  "version": 1,
+  "note": "Each scenario is the 2 workers that offer service echo. Heads are set by the run script, not here. profile live = the node reads my PC's RTX 5060 when it starts. Otherwise the node reports that saved file (OF_HETERO_PROFILE). sha = first 16 hex of the file's sha256; clusters.py stops if a file changed. taken_mib_per_gpu = memory the stand-in runner treats as already used on each GPU after the report (H2). Ports come from the seed (see clusters.py). Every node runs on my PC. Churn (a worker leaving during a run) is not included this week.",
+  "scenarios": [
+    {"name": "same", "degree": "homogeneous", "workers": [
+      {"name": "t4a", "seed": 2, "label": "saved real capture, Kaggle 2x T4", "profile": "resourceprofiler-v1/examples/fixture-kaggle-t4x2.json", "sha": "6a6999444413e74b", "taken_mib_per_gpu": 0},
+      {"name": "t4b", "seed": 3, "label": "saved real capture, Kaggle 2x T4", "profile": "resourceprofiler-v1/examples/fixture-kaggle-t4x2.json", "sha": "6a6999444413e74b", "taken_mib_per_gpu": 0}
+    ]},
+    {"name": "mixed_arch", "degree": "mixed architecture", "workers": [
+      {"name": "rtx", "seed": 2, "label": "real GPU, my PC", "profile": "live", "sha": null, "taken_mib_per_gpu": 0},
+      {"name": "arm", "seed": 3, "label": "hand-written arm64, no GPU tool", "profile": "experiments/profiles/arm64-handwritten.json", "sha": "2392deced4df410a", "taken_mib_per_gpu": 0}
+    ]},
+    {"name": "mixed_gpu", "degree": "mixed accelerator", "workers": [
+      {"name": "rtx", "seed": 2, "label": "real GPU, my PC", "profile": "live", "sha": null, "taken_mib_per_gpu": 0},
+      {"name": "t4", "seed": 3, "label": "saved real capture, Kaggle 2x T4", "profile": "resourceprofiler-v1/examples/fixture-kaggle-t4x2.json", "sha": "6a6999444413e74b", "taken_mib_per_gpu": 0}
+    ]},
+    {"name": "stale", "degree": "mixed accelerator, t4 report out of date", "workers": [
+      {"name": "rtx", "seed": 2, "label": "real GPU, my PC", "profile": "live", "sha": null, "taken_mib_per_gpu": 0},
+      {"name": "t4", "seed": 3, "label": "saved real capture, Kaggle 2x T4", "profile": "resourceprofiler-v1/examples/fixture-kaggle-t4x2.json", "sha": "6a6999444413e74b", "taken_mib_per_gpu": 12000}
+    ]}
+  ]
+}
