@@ -1,0 +1,2 @@
+12D3KooWB1b3 ['echo'] arm64 tool_missing []
+12D3KooWKRyz ['echo'] amd64 ok [('NVIDIA GeForce RTX 5060', 8151, 861, '12.0')]

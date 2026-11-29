@@ -1,0 +1,91 @@
+seq	job	round	try	status	node	backend	reply_seq	gpu	ms	reply
+1	any	1	1	200	12D3KooWKRyz	t4a	1	-	8.33	{"backend": "t4a", "seq": 1, "gpu": null}
+2	any	1	2	200	12D3KooWB1b3	t4b	2	-	2.27	{"backend": "t4b", "seq": 2, "gpu": null}
+3	any	1	3	200	12D3KooWKRyz	t4a	3	-	1.61	{"backend": "t4a", "seq": 3, "gpu": null}
+4	any	1	4	200	12D3KooWKRyz	t4a	4	-	1.73	{"backend": "t4a", "seq": 4, "gpu": null}
+5	any	1	5	200	12D3KooWB1b3	t4b	5	-	1.67	{"backend": "t4b", "seq": 5, "gpu": null}
+6	any	1	6	200	12D3KooWB1b3	t4b	6	-	1.55	{"backend": "t4b", "seq": 6, "gpu": null}
+7	any	1	7	200	12D3KooWB1b3	t4b	7	-	1.64	{"backend": "t4b", "seq": 7, "gpu": null}
+8	any	1	8	200	12D3KooWKRyz	t4a	8	-	1.98	{"backend": "t4a", "seq": 8, "gpu": null}
+9	any	1	9	200	12D3KooWB1b3	t4b	9	-	1.64	{"backend": "t4b", "seq": 9, "gpu": null}
+10	any	1	10	200	12D3KooWKRyz	t4a	10	-	1.67	{"backend": "t4a", "seq": 10, "gpu": null}
+11	cpu_amd64	1	1	200	12D3KooWB1b3	t4b	11	-	1.73	{"backend": "t4b", "seq": 11, "gpu": null}
+12	cpu_amd64	1	2	200	12D3KooWB1b3	t4b	12	-	1.70	{"backend": "t4b", "seq": 12, "gpu": null}
+13	cpu_amd64	1	3	200	12D3KooWB1b3	t4b	13	-	1.66	{"backend": "t4b", "seq": 13, "gpu": null}
+14	cpu_amd64	1	4	200	12D3KooWKRyz	t4a	14	-	1.63	{"backend": "t4a", "seq": 14, "gpu": null}
+15	cpu_amd64	1	5	200	12D3KooWB1b3	t4b	15	-	1.55	{"backend": "t4b", "seq": 15, "gpu": null}
+16	cpu_amd64	1	6	200	12D3KooWKRyz	t4a	16	-	1.60	{"backend": "t4a", "seq": 16, "gpu": null}
+17	cpu_amd64	1	7	200	12D3KooWB1b3	t4b	17	-	1.67	{"backend": "t4b", "seq": 17, "gpu": null}
+18	cpu_amd64	1	8	200	12D3KooWKRyz	t4a	18	-	1.54	{"backend": "t4a", "seq": 18, "gpu": null}
+19	cpu_amd64	1	9	200	12D3KooWB1b3	t4b	19	-	1.79	{"backend": "t4b", "seq": 19, "gpu": null}
+20	cpu_amd64	1	10	200	12D3KooWB1b3	t4b	20	-	1.63	{"backend": "t4b", "seq": 20, "gpu": null}
+21	cpu_arm64	1	1	503	-	-	-	-	0.43	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+22	cpu_arm64	1	2	503	-	-	-	-	0.44	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+23	cpu_arm64	1	3	503	-	-	-	-	0.39	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+24	cpu_arm64	1	4	503	-	-	-	-	0.48	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+25	cpu_arm64	1	5	503	-	-	-	-	0.40	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+26	cpu_arm64	1	6	503	-	-	-	-	0.40	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+27	cpu_arm64	1	7	503	-	-	-	-	0.40	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+28	cpu_arm64	1	8	503	-	-	-	-	0.39	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+29	cpu_arm64	1	9	503	-	-	-	-	0.43	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+30	cpu_arm64	1	10	503	-	-	-	-	0.40	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+31	gpu_any	1	1	200	12D3KooWKRyz	t4a	31	-	1.67	{"backend": "t4a", "seq": 31, "gpu": null}
+32	gpu_any	1	2	200	12D3KooWB1b3	t4b	32	-	1.59	{"backend": "t4b", "seq": 32, "gpu": null}
+33	gpu_any	1	3	200	12D3KooWKRyz	t4a	33	-	1.62	{"backend": "t4a", "seq": 33, "gpu": null}
+34	gpu_any	1	4	200	12D3KooWKRyz	t4a	34	-	1.85	{"backend": "t4a", "seq": 34, "gpu": null}
+35	gpu_any	1	5	200	12D3KooWB1b3	t4b	35	-	1.62	{"backend": "t4b", "seq": 35, "gpu": null}
+36	gpu_any	1	6	200	12D3KooWB1b3	t4b	36	-	1.66	{"backend": "t4b", "seq": 36, "gpu": null}
+37	gpu_any	1	7	200	12D3KooWKRyz	t4a	37	-	1.53	{"backend": "t4a", "seq": 37, "gpu": null}
+38	gpu_any	1	8	200	12D3KooWB1b3	t4b	38	-	1.69	{"backend": "t4b", "seq": 38, "gpu": null}
+39	gpu_any	1	9	200	12D3KooWKRyz	t4a	39	-	1.58	{"backend": "t4a", "seq": 39, "gpu": null}
+40	gpu_any	1	10	200	12D3KooWKRyz	t4a	40	-	1.58	{"backend": "t4a", "seq": 40, "gpu": null}
+41	cc8	1	1	503	-	-	-	-	0.39	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+42	cc8	1	2	503	-	-	-	-	0.43	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+43	cc8	1	3	503	-	-	-	-	0.40	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+44	cc8	1	4	503	-	-	-	-	0.42	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+45	cc8	1	5	503	-	-	-	-	0.42	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+46	cc8	1	6	503	-	-	-	-	0.40	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+47	cc8	1	7	503	-	-	-	-	0.42	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+48	cc8	1	8	503	-	-	-	-	0.47	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+49	cc8	1	9	503	-	-	-	-	0.47	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+50	cc8	1	10	503	-	-	-	-	0.41	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+51	free10g	1	1	200	12D3KooWKRyz	t4a	51	-	1.61	{"backend": "t4a", "seq": 51, "gpu": null}
+52	free10g	1	2	200	12D3KooWB1b3	t4b	52	-	1.62	{"backend": "t4b", "seq": 52, "gpu": null}
+53	free10g	1	3	200	12D3KooWB1b3	t4b	53	-	1.63	{"backend": "t4b", "seq": 53, "gpu": null}
+54	free10g	1	4	200	12D3KooWB1b3	t4b	54	-	1.57	{"backend": "t4b", "seq": 54, "gpu": null}
+55	free10g	1	5	200	12D3KooWB1b3	t4b	55	-	1.53	{"backend": "t4b", "seq": 55, "gpu": null}
+56	free10g	1	6	200	12D3KooWB1b3	t4b	56	-	1.71	{"backend": "t4b", "seq": 56, "gpu": null}
+57	free10g	1	7	200	12D3KooWKRyz	t4a	57	-	1.57	{"backend": "t4a", "seq": 57, "gpu": null}
+58	free10g	1	8	200	12D3KooWKRyz	t4a	58	-	1.69	{"backend": "t4a", "seq": 58, "gpu": null}
+59	free10g	1	9	200	12D3KooWB1b3	t4b	59	-	1.66	{"backend": "t4b", "seq": 59, "gpu": null}
+60	free10g	1	10	200	12D3KooWKRyz	t4a	60	-	1.71	{"backend": "t4a", "seq": 60, "gpu": null}
+61	cc8_free10g	1	1	503	-	-	-	-	0.42	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+62	cc8_free10g	1	2	503	-	-	-	-	0.41	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+63	cc8_free10g	1	3	503	-	-	-	-	0.41	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+64	cc8_free10g	1	4	503	-	-	-	-	0.51	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+65	cc8_free10g	1	5	503	-	-	-	-	0.41	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+66	cc8_free10g	1	6	503	-	-	-	-	0.40	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+67	cc8_free10g	1	7	503	-	-	-	-	0.41	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+68	cc8_free10g	1	8	503	-	-	-	-	0.41	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+69	cc8_free10g	1	9	503	-	-	-	-	0.45	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+70	cc8_free10g	1	10	503	-	-	-	-	0.41	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+71	cc13	1	1	503	-	-	-	-	0.38	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+72	cc13	1	2	503	-	-	-	-	0.39	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+73	cc13	1	3	503	-	-	-	-	0.43	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+74	cc13	1	4	503	-	-	-	-	0.41	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+75	cc13	1	5	503	-	-	-	-	0.44	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+76	cc13	1	6	503	-	-	-	-	0.39	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+77	cc13	1	7	503	-	-	-	-	0.40	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+78	cc13	1	8	503	-	-	-	-	0.48	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+79	cc13	1	9	503	-	-	-	-	0.39	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+80	cc13	1	10	503	-	-	-	-	0.40	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"no GPU meets min_cc and min_free_mib","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"no GPU meets min_cc and min_free_mib"}}
+81	arm64_gpu	1	1	503	-	-	-	-	0.41	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+82	arm64_gpu	1	2	503	-	-	-	-	0.43	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+83	arm64_gpu	1	3	503	-	-	-	-	0.39	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+84	arm64_gpu	1	4	503	-	-	-	-	0.41	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+85	arm64_gpu	1	5	503	-	-	-	-	0.40	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+86	arm64_gpu	1	6	503	-	-	-	-	0.39	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+87	arm64_gpu	1	7	503	-	-	-	-	0.43	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+88	arm64_gpu	1	8	503	-	-	-	-	0.47	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+89	arm64_gpu	1	9	503	-	-	-	-	0.38	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}
+90	arm64_gpu	1	10	503	-	-	-	-	0.39	{"error":"no provider meets the hardware needs","refused":{"12D3KooWB1b3qZxWJanuhtseF3DmPggHCtG36KZ9ixkqHtdKH9fh":"cpu_arch amd64, job wants arm64","12D3KooWKRyzVWW6ChFjQjK4miCty85Niy49tpPV95XdKu1BcvMA":"cpu_arch amd64, job wants arm64"}}

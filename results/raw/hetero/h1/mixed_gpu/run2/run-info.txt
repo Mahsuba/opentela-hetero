@@ -1,0 +1,12 @@
+part: h1
+scenario: mixed_gpu
+mode: strict
+policy: random
+started: 2026-11-29T18:30:24Z
+ended: 2026-11-29T18:30:33Z
+otela sha256: fa6da7046160add3
+ETH code: 64b8398
+workspace: 4bf79d8
+requests sha256: 0401e42def10c3c4
+filter log lines: 80
+retry log lines: 0

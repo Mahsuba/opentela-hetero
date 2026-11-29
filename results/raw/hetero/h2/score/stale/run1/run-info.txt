@@ -1,0 +1,12 @@
+part: h2
+scenario: stale
+mode: score
+policy: random
+started: 2026-11-29T18:28:49Z
+ended: 2026-11-29T18:29:18Z
+otela sha256: fa6da7046160add3
+ETH code: 64b8398
+workspace: 4bf79d8
+requests sha256: 20a1861763a34fb6
+filter log lines: 80
+retry log lines: 0
