@@ -1,0 +1,12 @@
+part: h1
+scenario: mixed_arch_real
+mode: off
+policy: random
+started: 2026-11-29T16:18:13Z
+ended: 2026-11-29T16:18:21Z
+otela sha256: 73841da9433a981a
+ETH code: e64bd1e
+workspace: 19cd632
+requests sha256: 0401e42def10c3c4
+filter log lines: 0
+retry log lines: 0

@@ -1,0 +1,81 @@
+seq	job	round	try	status	node	backend	reply_seq	gpu	ms	reply
+1	hold3g	1	1	507	12D3KooWB1b3	t4	1	-	12.99	{"backend": "t4", "seq": 1, "error": "no GPU has room"}
+2	hold3g	1	2	200	12D3KooWKRyz	rtx	2	0	2012.22	{"backend": "rtx", "seq": 2, "gpu": 0}
+3	hold3g	1	3	507	12D3KooWB1b3	t4	3	-	12.68	{"backend": "t4", "seq": 3, "error": "no GPU has room"}
+4	hold3g	1	4	200	12D3KooWB1b3	t4	4	0	2011.80	{"backend": "t4", "seq": 4, "gpu": 0}
+5	hold3g	1	5	200	12D3KooWKRyz	rtx	5	0	2011.27	{"backend": "rtx", "seq": 5, "gpu": 0}
+6	hold3g	1	6	507	12D3KooWKRyz	rtx	6	-	11.59	{"backend": "rtx", "seq": 6, "error": "no GPU has room"}
+7	hold3g	1	7	200	12D3KooWB1b3	t4	7	1	2010.16	{"backend": "t4", "seq": 7, "gpu": 1}
+8	hold3g	1	8	507	12D3KooWKRyz	rtx	8	-	10.38	{"backend": "rtx", "seq": 8, "error": "no GPU has room"}
+9	hold3g	2	1	200	12D3KooWB1b3	t4	9	0	2003.63	{"backend": "t4", "seq": 9, "gpu": 0}
+10	hold3g	2	2	200	12D3KooWKRyz	rtx	10	0	2003.70	{"backend": "rtx", "seq": 10, "gpu": 0}
+11	hold3g	2	3	507	12D3KooWKRyz	rtx	11	-	4.89	{"backend": "rtx", "seq": 11, "error": "no GPU has room"}
+12	hold3g	2	4	200	12D3KooWB1b3	t4	12	1	2004.51	{"backend": "t4", "seq": 12, "gpu": 1}
+13	hold3g	2	5	200	12D3KooWKRyz	rtx	13	0	2003.72	{"backend": "rtx", "seq": 13, "gpu": 0}
+14	hold3g	2	6	507	12D3KooWB1b3	t4	14	-	4.06	{"backend": "t4", "seq": 14, "error": "no GPU has room"}
+15	hold3g	2	7	507	12D3KooWKRyz	rtx	15	-	3.41	{"backend": "rtx", "seq": 15, "error": "no GPU has room"}
+16	hold3g	2	8	507	12D3KooWB1b3	t4	16	-	2.97	{"backend": "t4", "seq": 16, "error": "no GPU has room"}
+17	hold3g	3	1	200	12D3KooWKRyz	rtx	17	0	2006.11	{"backend": "rtx", "seq": 17, "gpu": 0}
+18	hold3g	3	2	507	12D3KooWKRyz	rtx	18	-	6.59	{"backend": "rtx", "seq": 18, "error": "no GPU has room"}
+19	hold3g	3	3	200	12D3KooWB1b3	t4	19	0	2005.46	{"backend": "t4", "seq": 19, "gpu": 0}
+20	hold3g	3	4	200	12D3KooWKRyz	rtx	20	0	2005.11	{"backend": "rtx", "seq": 20, "gpu": 0}
+21	hold3g	3	5	507	12D3KooWKRyz	rtx	21	-	7.57	{"backend": "rtx", "seq": 21, "error": "no GPU has room"}
+22	hold3g	3	6	507	12D3KooWKRyz	rtx	22	-	6.48	{"backend": "rtx", "seq": 22, "error": "no GPU has room"}
+23	hold3g	3	7	507	12D3KooWKRyz	rtx	23	-	5.41	{"backend": "rtx", "seq": 23, "error": "no GPU has room"}
+24	hold3g	3	8	507	12D3KooWKRyz	rtx	24	-	5.82	{"backend": "rtx", "seq": 24, "error": "no GPU has room"}
+25	hold3g	4	1	200	12D3KooWB1b3	t4	25	0	2003.37	{"backend": "t4", "seq": 25, "gpu": 0}
+26	hold3g	4	2	200	12D3KooWKRyz	rtx	26	0	2005.09	{"backend": "rtx", "seq": 26, "gpu": 0}
+27	hold3g	4	3	200	12D3KooWB1b3	t4	27	1	2004.71	{"backend": "t4", "seq": 27, "gpu": 1}
+28	hold3g	4	4	200	12D3KooWKRyz	rtx	28	0	2004.99	{"backend": "rtx", "seq": 28, "gpu": 0}
+29	hold3g	4	5	507	12D3KooWKRyz	rtx	29	-	5.54	{"backend": "rtx", "seq": 29, "error": "no GPU has room"}
+30	hold3g	4	6	507	12D3KooWKRyz	rtx	30	-	5.52	{"backend": "rtx", "seq": 30, "error": "no GPU has room"}
+31	hold3g	4	7	507	12D3KooWKRyz	rtx	31	-	5.48	{"backend": "rtx", "seq": 31, "error": "no GPU has room"}
+32	hold3g	4	8	507	12D3KooWKRyz	rtx	32	-	4.02	{"backend": "rtx", "seq": 32, "error": "no GPU has room"}
+33	hold3g	5	1	200	12D3KooWKRyz	rtx	33	0	2003.98	{"backend": "rtx", "seq": 33, "gpu": 0}
+34	hold3g	5	2	200	12D3KooWKRyz	rtx	34	0	2003.36	{"backend": "rtx", "seq": 34, "gpu": 0}
+35	hold3g	5	3	507	12D3KooWKRyz	rtx	35	-	3.17	{"backend": "rtx", "seq": 35, "error": "no GPU has room"}
+36	hold3g	5	4	200	12D3KooWB1b3	t4	36	0	2003.06	{"backend": "t4", "seq": 36, "gpu": 0}
+37	hold3g	5	5	507	12D3KooWKRyz	rtx	37	-	4.15	{"backend": "rtx", "seq": 37, "error": "no GPU has room"}
+38	hold3g	5	6	200	12D3KooWB1b3	t4	38	1	2002.79	{"backend": "t4", "seq": 38, "gpu": 1}
+39	hold3g	5	7	507	12D3KooWKRyz	rtx	39	-	2.79	{"backend": "rtx", "seq": 39, "error": "no GPU has room"}
+40	hold3g	5	8	507	12D3KooWKRyz	rtx	40	-	3.02	{"backend": "rtx", "seq": 40, "error": "no GPU has room"}
+41	hold3g	6	1	200	12D3KooWB1b3	t4	41	0	2004.44	{"backend": "t4", "seq": 41, "gpu": 0}
+42	hold3g	6	2	200	12D3KooWB1b3	t4	42	1	2004.38	{"backend": "t4", "seq": 42, "gpu": 1}
+43	hold3g	6	3	507	12D3KooWB1b3	t4	43	-	4.68	{"backend": "t4", "seq": 43, "error": "no GPU has room"}
+44	hold3g	6	4	200	12D3KooWKRyz	rtx	44	0	2004.54	{"backend": "rtx", "seq": 44, "gpu": 0}
+45	hold3g	6	5	200	12D3KooWKRyz	rtx	45	0	2004.55	{"backend": "rtx", "seq": 45, "gpu": 0}
+46	hold3g	6	6	507	12D3KooWB1b3	t4	46	-	4.58	{"backend": "t4", "seq": 46, "error": "no GPU has room"}
+47	hold3g	6	7	507	12D3KooWB1b3	t4	47	-	3.26	{"backend": "t4", "seq": 47, "error": "no GPU has room"}
+48	hold3g	6	8	507	12D3KooWKRyz	rtx	48	-	2.94	{"backend": "rtx", "seq": 48, "error": "no GPU has room"}
+49	hold3g	7	1	200	12D3KooWB1b3	t4	49	0	2004.02	{"backend": "t4", "seq": 49, "gpu": 0}
+50	hold3g	7	2	200	12D3KooWKRyz	rtx	50	0	2003.94	{"backend": "rtx", "seq": 50, "gpu": 0}
+51	hold3g	7	3	200	12D3KooWB1b3	t4	51	1	2004.21	{"backend": "t4", "seq": 51, "gpu": 1}
+52	hold3g	7	4	200	12D3KooWKRyz	rtx	52	0	2003.16	{"backend": "rtx", "seq": 52, "gpu": 0}
+53	hold3g	7	5	507	12D3KooWKRyz	rtx	53	-	4.04	{"backend": "rtx", "seq": 53, "error": "no GPU has room"}
+54	hold3g	7	6	507	12D3KooWKRyz	rtx	54	-	3.79	{"backend": "rtx", "seq": 54, "error": "no GPU has room"}
+55	hold3g	7	7	507	12D3KooWB1b3	t4	55	-	2.71	{"backend": "t4", "seq": 55, "error": "no GPU has room"}
+56	hold3g	7	8	507	12D3KooWKRyz	rtx	56	-	3.14	{"backend": "rtx", "seq": 56, "error": "no GPU has room"}
+57	hold3g	8	1	200	12D3KooWB1b3	t4	57	0	2004.93	{"backend": "t4", "seq": 57, "gpu": 0}
+58	hold3g	8	2	200	12D3KooWKRyz	rtx	58	0	2004.53	{"backend": "rtx", "seq": 58, "gpu": 0}
+59	hold3g	8	3	200	12D3KooWKRyz	rtx	59	0	2004.68	{"backend": "rtx", "seq": 59, "gpu": 0}
+60	hold3g	8	4	507	12D3KooWKRyz	rtx	60	-	5.36	{"backend": "rtx", "seq": 60, "error": "no GPU has room"}
+61	hold3g	8	5	507	12D3KooWKRyz	rtx	61	-	4.75	{"backend": "rtx", "seq": 61, "error": "no GPU has room"}
+62	hold3g	8	6	200	12D3KooWB1b3	t4	62	1	2003.97	{"backend": "t4", "seq": 62, "gpu": 1}
+63	hold3g	8	7	507	12D3KooWKRyz	rtx	63	-	4.75	{"backend": "rtx", "seq": 63, "error": "no GPU has room"}
+64	hold3g	8	8	507	12D3KooWB1b3	t4	64	-	3.29	{"backend": "t4", "seq": 64, "error": "no GPU has room"}
+65	hold3g	9	1	200	12D3KooWKRyz	rtx	65	0	2004.27	{"backend": "rtx", "seq": 65, "gpu": 0}
+66	hold3g	9	2	200	12D3KooWKRyz	rtx	66	0	2004.48	{"backend": "rtx", "seq": 66, "gpu": 0}
+67	hold3g	9	3	507	12D3KooWKRyz	rtx	67	-	5.48	{"backend": "rtx", "seq": 67, "error": "no GPU has room"}
+68	hold3g	9	4	200	12D3KooWB1b3	t4	68	0	2004.82	{"backend": "t4", "seq": 68, "gpu": 0}
+69	hold3g	9	5	507	12D3KooWKRyz	rtx	69	-	5.58	{"backend": "rtx", "seq": 69, "error": "no GPU has room"}
+70	hold3g	9	6	507	12D3KooWKRyz	rtx	70	-	5.57	{"backend": "rtx", "seq": 70, "error": "no GPU has room"}
+71	hold3g	9	7	507	12D3KooWKRyz	rtx	71	-	4.38	{"backend": "rtx", "seq": 71, "error": "no GPU has room"}
+72	hold3g	9	8	507	12D3KooWKRyz	rtx	72	-	4.72	{"backend": "rtx", "seq": 72, "error": "no GPU has room"}
+73	hold3g	10	1	200	12D3KooWKRyz	rtx	73	0	2005.19	{"backend": "rtx", "seq": 73, "gpu": 0}
+74	hold3g	10	2	200	12D3KooWB1b3	t4	74	0	2005.13	{"backend": "t4", "seq": 74, "gpu": 0}
+75	hold3g	10	3	200	12D3KooWKRyz	rtx	75	0	2003.63	{"backend": "rtx", "seq": 75, "gpu": 0}
+76	hold3g	10	4	507	12D3KooWKRyz	rtx	76	-	4.83	{"backend": "rtx", "seq": 76, "error": "no GPU has room"}
+77	hold3g	10	5	507	12D3KooWKRyz	rtx	77	-	5.19	{"backend": "rtx", "seq": 77, "error": "no GPU has room"}
+78	hold3g	10	6	507	12D3KooWKRyz	rtx	78	-	4.90	{"backend": "rtx", "seq": 78, "error": "no GPU has room"}
+79	hold3g	10	7	507	12D3KooWKRyz	rtx	79	-	3.49	{"backend": "rtx", "seq": 79, "error": "no GPU has room"}
+80	hold3g	10	8	200	12D3KooWB1b3	t4	80	1	2002.64	{"backend": "t4", "seq": 80, "gpu": 1}
