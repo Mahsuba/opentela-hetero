@@ -1,0 +1,26 @@
+goos: linux
+goarch: amd64
+pkg: opentela/internal/server
+cpu: AMD Ryzen 7 7700 8-Core Processor              
+BenchmarkHeteroFilter/nodes=2-16         	 2857132	       422.1 ns/op	     352 B/op	       3 allocs/op
+BenchmarkHeteroFilter/nodes=2-16         	 2916428	       410.6 ns/op	     352 B/op	       3 allocs/op
+BenchmarkHeteroFilter/nodes=2-16         	 2952529	       407.5 ns/op	     352 B/op	       3 allocs/op
+BenchmarkHeteroFilter/nodes=2-16         	 2948274	       406.8 ns/op	     352 B/op	       3 allocs/op
+BenchmarkHeteroFilter/nodes=2-16         	 2873446	       417.7 ns/op	     352 B/op	       3 allocs/op
+BenchmarkHeteroFilter/nodes=10-16        	  761274	      1518 ns/op	     528 B/op	       4 allocs/op
+BenchmarkHeteroFilter/nodes=10-16        	  737197	      1494 ns/op	     528 B/op	       4 allocs/op
+BenchmarkHeteroFilter/nodes=10-16        	  744988	      1536 ns/op	     528 B/op	       4 allocs/op
+BenchmarkHeteroFilter/nodes=10-16        	  787018	      1480 ns/op	     528 B/op	       4 allocs/op
+BenchmarkHeteroFilter/nodes=10-16        	  739504	      1492 ns/op	     528 B/op	       4 allocs/op
+BenchmarkHeteroFilter/nodes=100-16       	   73695	     16285 ns/op	    6584 B/op	      14 allocs/op
+BenchmarkHeteroFilter/nodes=100-16       	   73350	     16160 ns/op	    6584 B/op	      14 allocs/op
+BenchmarkHeteroFilter/nodes=100-16       	   74017	     16297 ns/op	    6584 B/op	      14 allocs/op
+BenchmarkHeteroFilter/nodes=100-16       	   73315	     16317 ns/op	    6584 B/op	      14 allocs/op
+BenchmarkHeteroFilter/nodes=100-16       	   73017	     16264 ns/op	    6584 B/op	      14 allocs/op
+BenchmarkHeteroFilter/nodes=1000-16      	    6291	    186106 ns/op	   97080 B/op	      25 allocs/op
+BenchmarkHeteroFilter/nodes=1000-16      	    6296	    181176 ns/op	   97080 B/op	      25 allocs/op
+BenchmarkHeteroFilter/nodes=1000-16      	    6482	    181510 ns/op	   97080 B/op	      25 allocs/op
+BenchmarkHeteroFilter/nodes=1000-16      	    6480	    181975 ns/op	   97080 B/op	      25 allocs/op
+BenchmarkHeteroFilter/nodes=1000-16      	    6009	    181801 ns/op	   97080 B/op	      25 allocs/op
+PASS
+ok  	opentela/internal/server	23.451s
