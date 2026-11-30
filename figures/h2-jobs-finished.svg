@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="system-ui, sans-serif">
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="16" y="26" font-size="16" fill="#191919" text-anchor="start" font-weight="600">H2: jobs finished when 8 jobs of 3000 MiB arrive at once, 10 rounds</text>
+<text x="16" y="46" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">One dot = one run: jobs that got a GPU (200) of 80. Dashed line = the most any picker could finish.</text>
+<circle cx="21" cy="66" r="5" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<text x="32" y="70" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">random (ETH default)</text>
+<circle cx="191" cy="66" r="5" fill="#00b894" stroke="#00b894" stroke-width="2"/>
+<text x="202" y="70" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">shortest-queue (ETH)</text>
+<circle cx="361" cy="66" r="5" fill="#f47230" stroke="#f47230" stroke-width="2"/>
+<text x="372" y="70" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">score (ours: most free GPU memory)</text>
+<line x1="64" x2="744" y1="368" y2="368" stroke="#e5e5e5"/>
+<text x="56" y="372" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0</text>
+<line x1="64" x2="744" y1="299" y2="299" stroke="#e5e5e5"/>
+<text x="56" y="303" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">20</text>
+<line x1="64" x2="744" y1="230" y2="230" stroke="#e5e5e5"/>
+<text x="56" y="234" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">40</text>
+<line x1="64" x2="744" y1="161" y2="161" stroke="#e5e5e5"/>
+<text x="56" y="165" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">60</text>
+<line x1="64" x2="744" y1="92" y2="92" stroke="#e5e5e5"/>
+<text x="56" y="96" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">80</text>
+<text transform="translate(18 230) rotate(-90)" font-size="12" fill="#666666" text-anchor="middle">jobs finished (of 80)</text>
+<text x="234" y="390" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">reports true</text>
+<line x1="70" x2="398" y1="92" y2="92" stroke="#666666" stroke-dasharray="4 3"/>
+<text x="398" y="108" font-size="10" fill="#666666" text-anchor="end" font-weight="normal">most possible</text>
+<g><title>random, reports true, run 1: 60 of 80 finished (rtx 20, t4 40). results/raw/baseline/h2/random/mixed_gpu/run1</title><circle cx="127" cy="161" r="10" fill="transparent"/>
+<circle cx="127" cy="161" r="4" fill="#257de0" stroke="#257de0" stroke-width="2"/></g>
+<g><title>random, reports true, run 2: 61 of 80 finished (rtx 19, t4 42). results/raw/baseline/h2/random/mixed_gpu/run2</title><circle cx="138" cy="157.55" r="10" fill="transparent"/>
+<circle cx="138" cy="157.55" r="4" fill="#257de0" stroke="#257de0" stroke-width="2"/></g>
+<g><title>random, reports true, run 3: 56 of 80 finished (rtx 19, t4 37). results/raw/baseline/h2/random/mixed_gpu/run3</title><circle cx="149" cy="174.8" r="10" fill="transparent"/>
+<circle cx="149" cy="174.8" r="4" fill="#257de0" stroke="#257de0" stroke-width="2"/></g>
+<g><title>random, reports true, run 4: 60 of 80 finished (rtx 20, t4 40). results/raw/baseline/h2/random/mixed_gpu/run4</title><circle cx="160" cy="161" r="10" fill="transparent"/>
+<circle cx="160" cy="161" r="4" fill="#257de0" stroke="#257de0" stroke-width="2"/></g>
+<g><title>random, reports true, run 5: 58 of 80 finished (rtx 20, t4 38). results/raw/baseline/h2/random/mixed_gpu/run5</title><circle cx="171" cy="167.9" r="10" fill="transparent"/>
+<circle cx="171" cy="167.9" r="4" fill="#257de0" stroke="#257de0" stroke-width="2"/></g>
+<text x="149" y="147.55" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">56-61</text>
+<g><title>shortest-queue, reports true, run 1: 60 of 80 finished (rtx 20, t4 40). results/raw/baseline/h2/shortest-queue/mixed_gpu/run1</title><circle cx="212" cy="161" r="10" fill="transparent"/>
+<circle cx="212" cy="161" r="4" fill="#00b894" stroke="#00b894" stroke-width="2"/></g>
+<g><title>shortest-queue, reports true, run 2: 59 of 80 finished (rtx 20, t4 39). results/raw/baseline/h2/shortest-queue/mixed_gpu/run2</title><circle cx="223" cy="164.45" r="10" fill="transparent"/>
+<circle cx="223" cy="164.45" r="4" fill="#00b894" stroke="#00b894" stroke-width="2"/></g>
+<g><title>shortest-queue, reports true, run 3: 60 of 80 finished (rtx 20, t4 40). results/raw/baseline/h2/shortest-queue/mixed_gpu/run3</title><circle cx="234" cy="161" r="10" fill="transparent"/>
+<circle cx="234" cy="161" r="4" fill="#00b894" stroke="#00b894" stroke-width="2"/></g>
+<g><title>shortest-queue, reports true, run 4: 60 of 80 finished (rtx 20, t4 40). results/raw/baseline/h2/shortest-queue/mixed_gpu/run4</title><circle cx="245" cy="161" r="10" fill="transparent"/>
+<circle cx="245" cy="161" r="4" fill="#00b894" stroke="#00b894" stroke-width="2"/></g>
+<g><title>shortest-queue, reports true, run 5: 60 of 80 finished (rtx 20, t4 40). results/raw/baseline/h2/shortest-queue/mixed_gpu/run5</title><circle cx="256" cy="161" r="10" fill="transparent"/>
+<circle cx="256" cy="161" r="4" fill="#00b894" stroke="#00b894" stroke-width="2"/></g>
+<text x="234" y="151" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">59-60</text>
+<g><title>score, reports true, run 1: 80 of 80 finished (rtx 0, t4 80). results/raw/hetero/h2/score/mixed_gpu/run1</title><circle cx="297" cy="92" r="10" fill="transparent"/>
+<circle cx="297" cy="92" r="4" fill="#f47230" stroke="#f47230" stroke-width="2"/></g>
+<g><title>score, reports true, run 2: 80 of 80 finished (rtx 0, t4 80). results/raw/hetero/h2/score/mixed_gpu/run2</title><circle cx="308" cy="92" r="10" fill="transparent"/>
+<circle cx="308" cy="92" r="4" fill="#f47230" stroke="#f47230" stroke-width="2"/></g>
+<g><title>score, reports true, run 3: 80 of 80 finished (rtx 0, t4 80). results/raw/hetero/h2/score/mixed_gpu/run3</title><circle cx="319" cy="92" r="10" fill="transparent"/>
+<circle cx="319" cy="92" r="4" fill="#f47230" stroke="#f47230" stroke-width="2"/></g>
+<g><title>score, reports true, run 4: 80 of 80 finished (rtx 0, t4 80). results/raw/hetero/h2/score/mixed_gpu/run4</title><circle cx="330" cy="92" r="10" fill="transparent"/>
+<circle cx="330" cy="92" r="4" fill="#f47230" stroke="#f47230" stroke-width="2"/></g>
+<g><title>score, reports true, run 5: 80 of 80 finished (rtx 0, t4 80). results/raw/hetero/h2/score/mixed_gpu/run5</title><circle cx="341" cy="92" r="10" fill="transparent"/>
+<circle cx="341" cy="92" r="4" fill="#f47230" stroke="#f47230" stroke-width="2"/></g>
+<text x="319" y="82" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">80</text>
+<text x="574" y="390" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal">reports stale (t4 filled up after it reported)</text>
+<line x1="410" x2="738" y1="230" y2="230" stroke="#666666" stroke-dasharray="4 3"/>
+<text x="738" y="246" font-size="10" fill="#666666" text-anchor="end" font-weight="normal">most possible</text>
+<g><title>random, reports stale (t4 filled up after it reported), run 1: 38 of 80 finished (rtx 20, t4 18). results/raw/baseline/h2/random/stale/run1</title><circle cx="467" cy="236.9" r="10" fill="transparent"/>
+<circle cx="467" cy="236.9" r="4" fill="#257de0" stroke="#257de0" stroke-width="2"/></g>
+<g><title>random, reports stale (t4 filled up after it reported), run 2: 39 of 80 finished (rtx 20, t4 19). results/raw/baseline/h2/random/stale/run2</title><circle cx="478" cy="233.45" r="10" fill="transparent"/>
+<circle cx="478" cy="233.45" r="4" fill="#257de0" stroke="#257de0" stroke-width="2"/></g>
+<g><title>random, reports stale (t4 filled up after it reported), run 3: 38 of 80 finished (rtx 20, t4 18). results/raw/baseline/h2/random/stale/run3</title><circle cx="489" cy="236.9" r="10" fill="transparent"/>
+<circle cx="489" cy="236.9" r="4" fill="#257de0" stroke="#257de0" stroke-width="2"/></g>
+<g><title>random, reports stale (t4 filled up after it reported), run 4: 40 of 80 finished (rtx 20, t4 20). results/raw/baseline/h2/random/stale/run4</title><circle cx="500" cy="230" r="10" fill="transparent"/>
+<circle cx="500" cy="230" r="4" fill="#257de0" stroke="#257de0" stroke-width="2"/></g>
+<g><title>random, reports stale (t4 filled up after it reported), run 5: 39 of 80 finished (rtx 20, t4 19). results/raw/baseline/h2/random/stale/run5</title><circle cx="511" cy="233.45" r="10" fill="transparent"/>
+<circle cx="511" cy="233.45" r="4" fill="#257de0" stroke="#257de0" stroke-width="2"/></g>
+<text x="489" y="220" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">38-40</text>
+<g><title>shortest-queue, reports stale (t4 filled up after it reported), run 1: 40 of 80 finished (rtx 20, t4 20). results/raw/baseline/h2/shortest-queue/stale/run1</title><circle cx="552" cy="230" r="10" fill="transparent"/>
+<circle cx="552" cy="230" r="4" fill="#00b894" stroke="#00b894" stroke-width="2"/></g>
+<g><title>shortest-queue, reports stale (t4 filled up after it reported), run 2: 40 of 80 finished (rtx 20, t4 20). results/raw/baseline/h2/shortest-queue/stale/run2</title><circle cx="563" cy="230" r="10" fill="transparent"/>
+<circle cx="563" cy="230" r="4" fill="#00b894" stroke="#00b894" stroke-width="2"/></g>
+<g><title>shortest-queue, reports stale (t4 filled up after it reported), run 3: 40 of 80 finished (rtx 20, t4 20). results/raw/baseline/h2/shortest-queue/stale/run3</title><circle cx="574" cy="230" r="10" fill="transparent"/>
+<circle cx="574" cy="230" r="4" fill="#00b894" stroke="#00b894" stroke-width="2"/></g>
+<g><title>shortest-queue, reports stale (t4 filled up after it reported), run 4: 40 of 80 finished (rtx 20, t4 20). results/raw/baseline/h2/shortest-queue/stale/run4</title><circle cx="585" cy="230" r="10" fill="transparent"/>
+<circle cx="585" cy="230" r="4" fill="#00b894" stroke="#00b894" stroke-width="2"/></g>
+<g><title>shortest-queue, reports stale (t4 filled up after it reported), run 5: 40 of 80 finished (rtx 20, t4 20). results/raw/baseline/h2/shortest-queue/stale/run5</title><circle cx="596" cy="230" r="10" fill="transparent"/>
+<circle cx="596" cy="230" r="4" fill="#00b894" stroke="#00b894" stroke-width="2"/></g>
+<text x="574" y="220" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">40</text>
+<g><title>score, reports stale (t4 filled up after it reported), run 1: 20 of 80 finished (rtx 0, t4 20). results/raw/hetero/h2/score/stale/run1</title><circle cx="637" cy="299" r="10" fill="transparent"/>
+<circle cx="637" cy="299" r="4" fill="#f47230" stroke="#f47230" stroke-width="2"/></g>
+<g><title>score, reports stale (t4 filled up after it reported), run 2: 20 of 80 finished (rtx 0, t4 20). results/raw/hetero/h2/score/stale/run2</title><circle cx="648" cy="299" r="10" fill="transparent"/>
+<circle cx="648" cy="299" r="4" fill="#f47230" stroke="#f47230" stroke-width="2"/></g>
+<g><title>score, reports stale (t4 filled up after it reported), run 3: 20 of 80 finished (rtx 0, t4 20). results/raw/hetero/h2/score/stale/run3</title><circle cx="659" cy="299" r="10" fill="transparent"/>
+<circle cx="659" cy="299" r="4" fill="#f47230" stroke="#f47230" stroke-width="2"/></g>
+<g><title>score, reports stale (t4 filled up after it reported), run 4: 20 of 80 finished (rtx 0, t4 20). results/raw/hetero/h2/score/stale/run4</title><circle cx="670" cy="299" r="10" fill="transparent"/>
+<circle cx="670" cy="299" r="4" fill="#f47230" stroke="#f47230" stroke-width="2"/></g>
+<g><title>score, reports stale (t4 filled up after it reported), run 5: 20 of 80 finished (rtx 0, t4 20). results/raw/hetero/h2/score/stale/run5</title><circle cx="681" cy="299" r="10" fill="transparent"/>
+<circle cx="681" cy="299" r="4" fill="#f47230" stroke="#f47230" stroke-width="2"/></g>
+<text x="659" y="289" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal">20</text>
+</svg>

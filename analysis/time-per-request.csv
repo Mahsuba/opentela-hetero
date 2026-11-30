@@ -1,0 +1,14 @@
+day,mode,cluster,reply,requests,median_ms,p90_ms,from
+day4,off,mixed_arch,200,400,1.63,1.71,results/raw/baseline/h1/mixed_arch/run*
+day4,off,mixed_arch_real,200,400,1.63,1.73,results/raw/baseline/h1/mixed_arch_real/run*
+day4,off,mixed_gpu,200,400,1.63,1.74,results/raw/baseline/h1/mixed_gpu/run*
+day4,off,same,200,400,1.65,1.78,results/raw/baseline/h1/same/run*
+day5,off,mixed_gpu,200,80,1.63,1.74,results/raw/hetero/control/h1/off/mixed_gpu/run*
+day5,strict,mixed_arch,200,200,1.64,1.74,results/raw/hetero/h1/mixed_arch/run*
+day5,strict,mixed_arch,503,200,0.40,0.45,results/raw/hetero/h1/mixed_arch/run*
+day5,strict,mixed_arch_real,200,200,1.66,1.78,results/raw/hetero/h1/mixed_arch_real/run*
+day5,strict,mixed_arch_real,503,200,0.40,0.44,results/raw/hetero/h1/mixed_arch_real/run*
+day5,strict,mixed_gpu,200,200,1.65,1.78,results/raw/hetero/h1/mixed_gpu/run*
+day5,strict,mixed_gpu,503,200,0.41,0.46,results/raw/hetero/h1/mixed_gpu/run*
+day5,strict,same,200,150,1.64,1.80,results/raw/hetero/h1/same/run*
+day5,strict,same,503,250,0.40,0.45,results/raw/hetero/h1/same/run*

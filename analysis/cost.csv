@@ -1,0 +1,14 @@
+what,value,unit,samples,from
+"filter time, 2 nodes",0.4,us,5,results/raw/cost/filter-bench.txt
+"filter time, 10 nodes",1.5,us,5,results/raw/cost/filter-bench.txt
+"filter time, 100 nodes",16.3,us,5,results/raw/cost/filter-bench.txt
+"filter time, 1000 nodes",181.8,us,5,results/raw/cost/filter-bench.txt
+"nvidia-smi reading, eth",58.5,ms,20,results/raw/cost/nvidia-smi.tsv
+"nvidia-smi reading, ours",57.7,ms,20,results/raw/cost/nvidia-smi.tsv
+"extra time per delivered request, strict minus off, same",-0.01,ms,-,time-per-request.csv
+"extra time per delivered request, strict minus off, mixed_arch",0.01,ms,-,time-per-request.csv
+"extra time per delivered request, strict minus off, mixed_arch_real",0.03,ms,-,time-per-request.csv
+"extra time per delivered request, strict minus off, mixed_gpu",0.02,ms,-,time-per-request.csv
+"bytes added to a node record: amd64 ok, 1 GPU",103,bytes,-,results/raw/hetero/h1/mixed_gpu/run1/table.txt
+"bytes added to a node record: amd64 ok, 2 GPU",129,bytes,-,results/raw/hetero/h1/same/run1/table.txt
+"bytes added to a node record: arm64 tool_missing, 0 GPU",85,bytes,-,results/raw/hetero/h1/mixed_arch_real/run1/table.txt

@@ -1,0 +1,56 @@
+OpenTela-Hetero Week 7 summary. Made by analysis/analyze.py from results/raw; do not edit by hand.
+
+H1 wrong placements of 80 tries with needs (5 runs each; chance = coin flip between the 2 workers)
+cluster          off      chance  strict   strict false refusals
+same             50       50.0    0        0
+mixed_arch       54-62    60.0    0        0
+mixed_arch_real  55-62    60.0    0        0
+mixed_gpu        48-52    50.0    0        0
+router reasons compared with the answer key: 1700, all equal
+H1 by the frozen rule: holds
+
+H2 jobs finished of 80 (5 runs each)
+random           true 56-61   stale 38-40
+shortest-queue   true 59-60   stale 40
+score            true 80      stale 20
+most possible    true 80      stale 40
+true: score beats both baselines in every run: True. stale: score below shortest-queue in every run: True
+random vs shortest-queue, true: ranges overlap, no difference
+H2 by the frozen rule: holds
+
+RQ4 node refusals by detail (strict, 5 runs): steered = another node fitted, so the job moved
+mixed_arch       compute_capability  nobody_fit  50
+mixed_arch       cpu_arch            nobody_fit  50
+mixed_arch       cpu_arch            steered     100
+mixed_arch       free_memory         nobody_fit  100
+mixed_arch       gpu_status          nobody_fit  200
+mixed_arch       gpu_status          steered     100
+mixed_arch_real  compute_capability  nobody_fit  50
+mixed_arch_real  cpu_arch            nobody_fit  50
+mixed_arch_real  cpu_arch            steered     100
+mixed_arch_real  free_memory         nobody_fit  100
+mixed_arch_real  gpu_status          nobody_fit  200
+mixed_arch_real  gpu_status          steered     100
+mixed_gpu        compute_capability  nobody_fit  150
+mixed_gpu        compute_capability  steered     50
+mixed_gpu        cpu_arch            nobody_fit  200
+mixed_gpu        free_memory         nobody_fit  50
+mixed_gpu        free_memory         steered     50
+same             compute_capability  nobody_fit  300
+same             cpu_arch            nobody_fit  200
+
+H3 cost (limits frozen in experiments/hypotheses.md)
+filter time, 2 nodes: 0.4 us
+filter time, 10 nodes: 1.5 us
+filter time, 100 nodes: 16.3 us
+filter time, 1000 nodes: 181.8 us
+nvidia-smi reading, eth: 58.5 ms
+nvidia-smi reading, ours: 57.7 ms
+extra time per delivered request, strict minus off, same: -0.01 ms
+extra time per delivered request, strict minus off, mixed_arch: 0.01 ms
+extra time per delivered request, strict minus off, mixed_arch_real: 0.03 ms
+extra time per delivered request, strict minus off, mixed_gpu: 0.02 ms
+bytes added to a node record: amd64 ok, 1 GPU: 103 bytes
+bytes added to a node record: amd64 ok, 2 GPU: 129 bytes
+bytes added to a node record: arm64 tool_missing, 0 GPU: 85 bytes
+H3 by the frozen rule: holds
