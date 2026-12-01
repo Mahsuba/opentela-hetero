@@ -3,7 +3,9 @@
 # (experiments/clusters.json) + their stand-in runners, all on this PC.
 # Sends the fixed requests, saves raw outputs, stops everything.
 # Usage, from the repo root: sh experiments/run-one.sh h1|h2 SCENARIO MODE POLICY OUT
-# MODE = off|strict (OF_HETERO_PLACEMENT), POLICY = ETH --lb-policy.
+# MODE = off, strict or score (OF_HETERO_PLACEMENT), POLICY = ETH --lb-policy.
+# ETH = path of the OpenTela checkout, only written into run-info.txt
+# (default ../OpenTela).
 set -u
 [ $# -eq 5 ] || { echo "usage: sh experiments/run-one.sh h1|h2 SCENARIO MODE POLICY OUT"; exit 2; }
 part=$1 scenario=$2 mode=$3 policy=$4 out=$5
@@ -76,7 +78,7 @@ python3 experiments/expand.py "$part" | python3 experiments/send.py "$part" 8092
 {
 	echo "ended: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
 	echo "otela sha256: $(sha256sum "$bin" | cut -c1-16)"
-	echo "ETH code: $(git -C "${ETH:-/mnt/c/Users/user/opentela}" describe --always --dirty 2>/dev/null || echo unknown)"
+	echo "ETH code: $(git -C "${ETH:-../OpenTela}" describe --always --dirty 2>/dev/null || echo unknown)"
 	echo "workspace: $(git describe --always --dirty)"
 	echo "requests sha256: $(python3 experiments/expand.py "$part" | sha256sum | cut -c1-16)"
 	echo "filter log lines: $(grep -o 'hetero strict' "$w/head.log" | wc -l)"

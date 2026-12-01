@@ -60,3 +60,11 @@ Workbook check met: a node can report its capability profile.
   two different identities (check --seed / --ephemeral-identity).
 - Without --mode standalone, a node looks up ETH's public network
   (root.go:50). Always use standalone for experiments.
+
+## Update (Week 8)
+
+- Same peer id: solved on Day 4 by giving every node its own
+  `--config-dir` (`integration/propagation.md`).
+- collected_at of a saved profile stays the capture time. No experiment
+  used it for a decision: the "is this reading too old?" check was not
+  built.

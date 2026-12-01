@@ -3,6 +3,8 @@
 # (off = ETH routing, strict = hardware filter) on one PC; the same 50 jobs
 # go to both heads. Usage, from the repo root: sh demo/run-demo.sh RUN
 # Needs /tmp/otela from branch hetero/capability-fields. Logs: /tmp/d7/
+# ETH = path of the OpenTela checkout, only written into run-info.txt
+# (default ../OpenTela).
 set -u
 run=${1:-}
 out=demo/runs/$run
@@ -66,7 +68,7 @@ sh demo/check.sh "$out/off.tsv" > "$out/off-check.txt"
 sh demo/check.sh "$out/strict.tsv" > "$out/strict-check.txt"
 {
 	echo "otela sha256: $(sha256sum "$bin" | cut -c1-16)"
-	echo "ETH code: $(git -C "${ETH:-/mnt/c/Users/user/opentela}" describe --always --dirty 2>/dev/null || echo unknown)"
+	echo "ETH code: $(git -C "${ETH:-../OpenTela}" describe --always --dirty 2>/dev/null || echo unknown)"
 	echo "workspace: $(git describe --always --dirty)"
 	echo "filter log lines: strict head $(grep -c 'hetero strict' "$w/head-strict.log"), off head $(grep -c 'hetero strict' "$w/head-off.log")"
 } >> "$out/run-info.txt"

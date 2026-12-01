@@ -86,3 +86,9 @@ I predicted 103 and 129 before running.
 - B (normal mode) prints "Connectivity incomplete ... relay_reserved=false;
   retrying" (connectivity.go:324). It tries to reserve a relay node and
   there is none. It did not stop the sharing.
+
+## Update (Week 8)
+
+Week 7 did not measure the network traffic or the delivery delay either.
+Both are still open (see "What this experiment cannot prove" in
+`week7-results.md`).

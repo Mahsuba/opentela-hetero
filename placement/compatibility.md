@@ -45,3 +45,8 @@ The test nodes: 2 are real readings (my RTX 5060: 12.0, 8151 MiB total, 704 used
 - The check trusts what each node says about itself. Nothing verifies it.
 - Used memory changes over time. The check sees the last value the node shared (H3).
 - OpenTela's AMD reading gives no compute capability, so a job with `MinCC` refuses AMD nodes.
+
+## Update (Week 8)
+The two "yet" lines above were true on Day 5. On Day 6 the router started
+using this check, and a request now states its needs with `X-Otela-Need-*`
+headers (`experiment/modes.md`, `report/design.md`).
