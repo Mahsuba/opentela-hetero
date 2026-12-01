@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 570" font-family="system-ui, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker></defs>
+<rect width="980" height="570" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Data flow: one hardware note and one job, with real example values</text>
+<text x="16" y="48" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Example: two workers, rtx (my RTX 5060, live) and t4 (saved Kaggle profile, 2x T4). One head receives the job.</text>
+<rect x="16" y="61" width="14" height="14" rx="3" fill="#f2f2f2" stroke="#9a9a9a"/>
+<text x="36" y="72" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">ETH's code, unchanged</text>
+<rect x="200" y="61" width="14" height="14" rx="3" fill="#fde9dc" stroke="#f47230"/>
+<text x="220" y="72" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">new or changed by OpenTela-Hetero</text>
+<text x="16" y="108" font-size="15" fill="#191919" text-anchor="start" font-weight="600">A. How a worker's hardware note reaches the head</text>
+<rect x="16" y="120" width="225" height="110" rx="8" fill="#fde9dc" stroke="#f47230" stroke-width="1.5"/>
+<text x="26" y="140" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">A1. rtx worker starts</text>
+<text x="26" y="158" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">Runs nvidia-smi twice:</text>
+<text x="26" y="174" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">1) name, memory (ETH)</text>
+<text x="26" y="190" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">2) name, compute capability</text>
+<text x="26" y="206" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">Reads its CPU type from Go.</text>
+<rect x="262" y="120" width="225" height="110" rx="8" fill="#fde9dc" stroke="#f47230" stroke-width="1.5"/>
+<text x="272" y="140" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">A2. Note gets filled</text>
+<text x="272" y="158" font-size="12" fill="#333333" text-anchor="start" font-weight="normal" font-family="ui-monospace, monospace">cpu_arch: amd64</text>
+<text x="272" y="174" font-size="12" fill="#333333" text-anchor="start" font-weight="normal" font-family="ui-monospace, monospace">gpu_status: ok</text>
+<text x="272" y="190" font-size="12" fill="#333333" text-anchor="start" font-weight="normal" font-family="ui-monospace, monospace">RTX 5060  8151 / 704 MiB</text>
+<text x="272" y="206" font-size="12" fill="#333333" text-anchor="start" font-weight="normal" font-family="ui-monospace, monospace">compute_capability: 12.0</text>
+<text x="272" y="222" font-size="12" fill="#333333" text-anchor="start" font-weight="normal" font-family="ui-monospace, monospace">collected_at: ...T14:38:29Z</text>
+<rect x="508" y="120" width="225" height="110" rx="8" fill="#f2f2f2" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="518" y="140" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">A3. Note is shared</text>
+<text x="518" y="158" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">ETH's CRDT copies the note</text>
+<text x="518" y="174" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">to every node.</text>
+<text x="518" y="190" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">Our fields add 103 bytes</text>
+<text x="518" y="206" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">(1 GPU) to the note.</text>
+<rect x="754" y="120" width="225" height="110" rx="8" fill="#f2f2f2" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="764" y="140" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">A4. Head's node table</text>
+<text x="764" y="158" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">rtx: amd64, 1 GPU, cc 12.0,</text>
+<text x="764" y="174" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">     7447 MiB free</text>
+<text x="764" y="190" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">t4: amd64, 2 GPUs, cc 7.5,</text>
+<text x="764" y="206" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">     15360 MiB free each</text>
+<line x1="241" y1="175" x2="260" y2="175" stroke="#191919" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="487" y1="175" x2="506" y2="175" stroke="#191919" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="733" y1="175" x2="752" y2="175" stroke="#191919" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="16" y="276" font-size="15" fill="#191919" text-anchor="start" font-weight="600">B. How a job is placed (mode strict)</text>
+<rect x="16" y="288" width="225" height="110" rx="8" fill="#f2f2f2" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="26" y="308" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">B1. User sends a job</text>
+<text x="26" y="326" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">The request carries a header:</text>
+<text x="26" y="342" font-size="12" fill="#333333" text-anchor="start" font-weight="normal" font-family="ui-monospace, monospace">X-Otela-Need-Min-CC: 8.0</text>
+<text x="26" y="358" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">(other needs: Arch, Min-Free-MiB).</text>
+<text x="26" y="374" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">No header = no need.</text>
+<rect x="262" y="288" width="225" height="110" rx="8" fill="#f2f2f2" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="272" y="308" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">B2. Who offers it?</text>
+<text x="272" y="326" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">ETH finds the nodes that offer</text>
+<text x="272" y="342" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">the requested model.</text>
+<text x="272" y="358" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">Candidates: rtx, t4</text>
+<rect x="508" y="288" width="225" height="110" rx="8" fill="#fde9dc" stroke="#f47230" stroke-width="1.5"/>
+<text x="518" y="308" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">B3. Our filter checks</text>
+<text x="518" y="326" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">rtx: 12.0 &gt;= 8.0  -&gt; keep</text>
+<text x="518" y="342" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">t4: 7.5 &lt; 8.0  -&gt; refuse,</text>
+<text x="518" y="358" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">reason "no GPU meets min_cc</text>
+<text x="518" y="374" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">and min_free_mib"</text>
+<rect x="754" y="288" width="225" height="110" rx="8" fill="#f2f2f2" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="764" y="308" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">B4. ETH picks a node</text>
+<text x="764" y="326" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">ETH's picker chooses</text>
+<text x="764" y="342" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">from the kept list: [rtx].</text>
+<text x="764" y="358" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">Job goes to rtx.</text>
+<text x="764" y="374" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">Reply 200.</text>
+<line x1="241" y1="343" x2="260" y2="343" stroke="#191919" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="487" y1="343" x2="506" y2="343" stroke="#191919" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="733" y1="343" x2="752" y2="343" stroke="#191919" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="866" y1="230" x2="642" y2="286" stroke="#191919" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="760" y="268" font-size="11.5" fill="#666666" text-anchor="start" font-weight="normal">the filter reads this table</text>
+<text x="16" y="440" font-size="15" fill="#191919" text-anchor="start" font-weight="600">Other cases</text>
+<rect x="16" y="452" width="307" height="100" rx="8" fill="#fde9dc" stroke="#f47230" stroke-width="1.5"/>
+<text x="26" y="472" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">Nobody fits</text>
+<text x="26" y="490" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">Every node is refused. The head replies</text>
+<text x="26" y="506" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">503 with each node's reason, e.g.</text>
+<text x="26" y="522" font-size="12" fill="#333333" text-anchor="start" font-weight="normal" font-family="ui-monospace, monospace">cpu_arch amd64, job wants arm64</text>
+<text x="26" y="538" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">The job is never sent.</text>
+<rect x="337" y="452" width="307" height="100" rx="8" fill="#f2f2f2" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="347" y="472" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">Mode off (baseline)</text>
+<text x="347" y="490" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">Step B3 is skipped. The headers are</text>
+<text x="347" y="506" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">never read. Routing is exactly ETH's,</text>
+<text x="347" y="522" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">so a job can land on t4 even though</text>
+<text x="347" y="538" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">t4 is too old for it (wrong placement).</text>
+<rect x="658" y="452" width="306" height="100" rx="8" fill="#fde9dc" stroke="#f47230" stroke-width="1.5"/>
+<text x="668" y="472" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">Mode score</text>
+<text x="668" y="490" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">After B3, keep only the node(s) whose</text>
+<text x="668" y="506" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">best fitting GPU has the most free</text>
+<text x="668" y="522" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">memory. Uses the note's numbers, so if</text>
+<text x="668" y="538" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">the note is old, the pick can be wrong.</text>
+</svg>
