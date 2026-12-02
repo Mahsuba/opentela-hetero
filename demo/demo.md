@@ -1,6 +1,11 @@
 # Five-minute demo
 
-**Watch:** `opentela-hetero-demo-captions.mp4` on the [v1.0 release page](https://github.com/Mahsuba/opentela-hetero/releases/tag/v1.0).
+**Watch** (2 minutes, captions, no sound):
+
+
+https://github.com/user-attachments/assets/a908e079-47ba-49b4-b5d1-69844b786fa8
+
+
 
 ## What it shows
 OpenTela sends a job to a worker that offers the right service. Its default router picks one at random and does not read the worker's hardware. With our change, each worker reports its CPU type and GPU details, the heads learn them through OpenTela's own shared table, and the head refuses workers that cannot run the job.
