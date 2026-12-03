@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<rect width="880" height="400" rx="14" fill="#ffffff"/>
+<defs>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9a9a9a"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker>
+</defs>
+
+<text x="440" y="36" font-size="18" font-weight="600" fill="#191919" text-anchor="middle">One job, three workers: who should get it?</text>
+<rect x="190" y="52" width="500" height="40" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.2"/>
+<text x="440" y="77" font-size="13.5" fill="#191919" text-anchor="middle">Job: needs an NVIDIA GPU with compute capability 8.0 or newer</text>
+
+<!-- left panel: OpenTela as it is -->
+<rect x="24" y="112" width="404" height="264" rx="12" fill="#f7f7f7" stroke="#d6d6d6"/>
+<text x="44" y="140" font-size="14.5" font-weight="600" fill="#191919">OpenTela as it is</text>
+<text x="44" y="160" font-size="12" fill="#666666">By default, the router picks a worker at random.</text>
+<text x="44" y="176" font-size="12" fill="#666666">It does not read the worker's hardware.</text>
+<rect x="44" y="236" width="96" height="44" rx="8" fill="#f2f2f2" stroke="#9a9a9a"/>
+<text x="92" y="263" font-size="13" fill="#191919" text-anchor="middle">router</text>
+<path d="M140,250 C175,250 185,214 222,214" fill="none" stroke="#9a9a9a" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<path d="M140,258 L222,258" fill="none" stroke="#9a9a9a" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<path d="M140,266 C175,266 185,302 222,302" fill="none" stroke="#9a9a9a" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<g font-size="12.5" fill="#191919">
+<rect x="226" y="196" width="180" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/><text x="240" y="219">RTX 5060 · cc 12.0</text>
+<rect x="226" y="240" width="180" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/><text x="240" y="263">T4 · cc 7.5</text>
+<rect x="226" y="284" width="180" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/><text x="240" y="307">arm64 CPU · no GPU</text>
+</g>
+<text x="388" y="219" font-size="15" fill="#2e9e6a" text-anchor="middle">✓</text>
+<text x="388" y="263" font-size="15" fill="#c9503e" text-anchor="middle">✗</text>
+<text x="388" y="307" font-size="15" fill="#c9503e" text-anchor="middle">✗</text>
+<text x="44" y="354" font-size="12.5" fill="#191919">Often the job lands on a worker that cannot run it.</text>
+
+<!-- right panel: with the hardware check -->
+<rect x="452" y="112" width="404" height="264" rx="12" fill="#fff7f2" stroke="#f6c4a6"/>
+<text x="472" y="140" font-size="14.5" font-weight="600" fill="#191919">With OpenTela-Hetero</text>
+<text x="472" y="160" font-size="12" fill="#666666">Each worker shares a note about its hardware.</text>
+<text x="472" y="176" font-size="12" fill="#666666">The router reads it and skips workers that do not fit.</text>
+<rect x="472" y="236" width="96" height="44" rx="8" fill="#fde9dc" stroke="#f47230"/>
+<text x="520" y="256" font-size="13" fill="#191919" text-anchor="middle">router</text>
+<text x="520" y="271" font-size="11" fill="#666666" text-anchor="middle">+ check</text>
+<path d="M568,250 C603,250 613,214 650,214" fill="none" stroke="#f47230" stroke-width="2" marker-end="url(#o)"/>
+<g font-size="12.5" fill="#191919">
+<rect x="654" y="196" width="180" height="36" rx="8" fill="#fde9dc" stroke="#f47230"/><text x="668" y="219">RTX 5060 · cc 12.0</text>
+<rect x="654" y="240" width="180" height="36" rx="8" fill="#ffffff" stroke="#d6d6d6"/><text x="668" y="263" fill="#9a9a9a">T4 · cc 7.5</text>
+<rect x="654" y="284" width="180" height="36" rx="8" fill="#ffffff" stroke="#d6d6d6"/><text x="668" y="307" fill="#9a9a9a">arm64 CPU · no GPU</text>
+</g>
+<text x="816" y="219" font-size="15" fill="#2e9e6a" text-anchor="middle">✓</text>
+<text x="600" y="296" font-size="11" fill="#666666" text-anchor="middle">skipped,</text>
+<text x="600" y="310" font-size="11" fill="#666666" text-anchor="middle">with a reason</text>
+<text x="472" y="354" font-size="12.5" fill="#191919">The job goes only to a worker that fits.</text>
+</svg>
